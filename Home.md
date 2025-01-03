@@ -1,7 +1,5 @@
 # AdCast
-Simple and memorable, focusing on broadcasting ads.
 
-# Description
 The product is designed to simplify client outreach for small business owners. Many business owners occasionally need to send targeted advertisements or updates to their clients via email or WhatsApp but lack the time or resources to manage this effectively. This product will serve as a centralized platform to manage a list of client contacts (emails and/or phone numbers) and streamline the communication process.
 
 # How It Works
